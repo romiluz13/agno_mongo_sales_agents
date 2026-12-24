@@ -90,3 +90,9 @@ temp/
 *secret*
 *token*
 config/secrets.json
+
+.env
+.env.*
+!.env.example
+uploaded_files/
+.wwebjs_auth/
